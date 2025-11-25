@@ -1,0 +1,8 @@
+-- CreateTable
+CREATE TABLE "TrainingLog" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "exercise" TEXT NOT NULL,
+    "weight" REAL NOT NULL,
+    "reps" INTEGER NOT NULL,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
